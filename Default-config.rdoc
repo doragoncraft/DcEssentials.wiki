@@ -1,4 +1,4 @@
-(({#Now you can display titles to players!
+#Now you can display titles to players!
 #Simply change the times that fit you.
 #Remebmer! - 20 tickes = 1 second. (The numbers are ticks).
 
@@ -271,4 +271,4 @@ gui:
           - "&7Click Here to exit"
       message-send:
         - "You are no longer in edit mode!"
-#####################}))
+#####################
