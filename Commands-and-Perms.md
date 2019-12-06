@@ -1,5 +1,6 @@
 # Placeholder
 [%player%] - Player name
+[%Target%]
 
 # Commands and its perms
 /ctc - clears full server chat 
